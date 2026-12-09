@@ -1,20 +1,20 @@
 {
-  "name": "covalence",
-  "package": "covalence",
-  "version": "1.0.0",
-  "title": "مكتبة covalence — مكتبة covalence للغة APL للغة APL",
-  "description": "مكتبة covalence للغة APL. كلمات عربية للغة APL تلف حزمة covalence.",
-  "entry": "covalence_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "covalence"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "covalence"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-covalence"
+ "name": "covalence",
+ "package": "covalence",
+ "version": "1.0.0",
+ "title": "مكتبة covalence للغة APL",
+ "description": "مكتبة covalence للغة APL. كلمات عربية للغة APL تلف حزمة covalence.",
+ "entry": "covalence_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "covalence"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "covalence"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-covalence"
 }
