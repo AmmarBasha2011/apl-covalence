@@ -3,7 +3,7 @@
  "package": "covalence",
  "version": "1.0.0",
  "title": "مكتبة covalence للغة APL",
- "description": "مكتبة covalence للغة APL. كلمات عربية للغة APL تلف حزمة covalence.",
+ "description": "التعامل مع Covalence بأسماء عربية: مجلد الإعدادات وقراءتها الإلزامية.",
  "entry": "covalence_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
